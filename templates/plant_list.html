@@ -1,0 +1,31 @@
+{% extends 'home.html' %}
+{% load static %}
+
+
+
+{% block title %}Gallery - My Site{% endblock %}
+
+{% block content %}
+    <h2>Image Gallery</h2>
+<ol>
+    {% for plant in plants %}
+                <div class="card" style="width: 18rem;">
+                  <img src="{{plant.plant_image.url}}" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">{{plant.plant_name | title }}</h5>
+                    <p class="card-text">{{plant.plant_description}}</p>
+                  </div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">An item</li>
+
+                  </ul>
+                  <div class="card-body">
+                    <a href="{% url 'view' plant.pk %}" class="card-link">View item</a>
+                  </div>
+                </div>
+    {% endfor %}
+</ol>
+
+{% endblock %}
+{% block hero %}
+{% endblock %}

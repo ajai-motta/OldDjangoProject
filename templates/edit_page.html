@@ -1,0 +1,18 @@
+<!-- templates/select_article.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select PLant to Edit</title>
+</head>
+<body>
+    <h1>Select a Plant to Edit</h1>
+    <ul>
+        {% for pl in plant %}
+            <li>
+
+                <a href="{% url 'admin_edit' pl.pk %}"> {{ pl.plant_name }} Edit</a>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

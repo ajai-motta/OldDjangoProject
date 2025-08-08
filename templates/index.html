@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+{% block hero%}
+    <section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Your Garden of Botanics</h1>
+        <p>Explore beautiful plants and make your home greener.</p>
+       <a href="/home" class="btn">Vist Our Site <span>&rarr;</span></a>
+    </div>
+        </section>
+        {% endblock %}
+
+</body>
+</html>

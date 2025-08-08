@@ -1,0 +1,10 @@
+{% if query %}
+    <h2>Results for "{{ query }}":</h2>
+    <ul>
+        {% for result in results %}
+            <li>{{ result.plant_name }}</li> <!-- Adjust for your model fields -->
+        {% empty %}
+            <li>No results found.</li>
+        {% endfor %}
+    </ul>
+{% endif %}

@@ -1,0 +1,135 @@
+/* Global Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+header {
+    background-color: #2C3E50;
+    color: white;
+    padding: 10px 20px;
+}
+
+nav {
+    display: flex; /* Use Flexbox to arrange the navbar items */
+    justify-content: space-between; /* Space out logo and navigation links */
+    align-items: center; /* Vertically align items */
+}
+
+nav .logo a {
+    font-size: 1.8em;
+    font-weight: 500;
+}
+
+.nav-links {
+    list-style-type: none;
+    display: flex; /* Display list items horizontally */
+    gap: 30px;  /* Space between each link */
+}
+
+.nav-links li {
+    display: inline; /* Ensure list items are aligned horizontally */
+}
+
+.nav-links li a {
+    color: black;
+    font-weight: 500;
+    font-size: 1.1em;
+    padding: 10px 20px; /* Padding around the links */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s ease; /* Smooth transition on hover */
+}
+
+/* Hover effect for navbar links */
+.nav-links li a:hover {
+    background-color: #F39C12;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background-image: url('/static/uploads/mktg-su-20230616-leach-botanical-garden-stairs-01.jpeg'); /* Replace with your image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    padding: 15px 25px;
+    background-color: #F39C12;
+    color: white;
+    font-size: 1.1em;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: #E67E22;
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    background-color: #ecf0f1;
+}
+
+.feature-box {
+    text-align: center;
+    width: 30%;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+}
+
+.feature-box h3 {
+    font-size: 1.6em;
+    margin-bottom: 20px;
+}
+
+.feature-box p {
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

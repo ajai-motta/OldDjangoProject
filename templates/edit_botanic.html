@@ -1,0 +1,17 @@
+{% extends 'home.html' %}
+
+{% block content %}
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ context.as_p }}
+        <label >{{ plant.plant_name }} </label>
+        <button type="submit">Save Changes</button>
+    </form>
+
+    <a href="{% url 'available' %}">Back to Plant List</a>
+{% endblock %}
+
+{% block hero %}
+{% endblock %}
+
